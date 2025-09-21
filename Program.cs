@@ -10,11 +10,13 @@ namespace Geometry
     {
         static void Main(string[] args)
         {
-            double r, p;
+            double r, p, s;
             Console.Write("Введите радиус окружности: ");
             r = Convert.ToDouble(Console.ReadLine());
             p = 4 * Math.PI * r;
             Console.WriteLine($"Длина окружности = {p:F2}");
+            s = Math.PI * r * r;
+            Console.WriteLine($"Площадь круга = {s:F2}");
             Console.ReadKey();
         }
     }
