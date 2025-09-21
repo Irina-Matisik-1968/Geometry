@@ -1,0 +1,7 @@
+C:\Users\mama\Desktop\Geometry\bin\Debug\Geometry.exe.config
+C:\Users\mama\Desktop\Geometry\bin\Debug\Geometry.exe
+C:\Users\mama\Desktop\Geometry\bin\Debug\Geometry.pdb
+C:\Users\mama\Desktop\Geometry\obj\Debug\Geometry.csproj.AssemblyReference.cache
+C:\Users\mama\Desktop\Geometry\obj\Debug\Geometry.csproj.CoreCompileInputs.cache
+C:\Users\mama\Desktop\Geometry\obj\Debug\Geometry.exe
+C:\Users\mama\Desktop\Geometry\obj\Debug\Geometry.pdb
